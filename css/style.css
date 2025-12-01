@@ -1,0 +1,140 @@
+*{
+    box-sizing: border-box;
+}
+.navbar .title{
+    font-size: 12px;
+}
+.navbar  .icon{
+    width: 50px;
+    height: 50px;
+    background-image: linear-gradient(90deg,rgb(255, 105, 0),#ff6900);
+}
+.navbar .icons .icon1{
+    color: gray;
+}
+.navbar .icons .icon1:hover{
+    color: #ff6900;
+}
+.navbar .right .img{
+    width: 50px;
+    height: 50px;
+    border: #ff6900 solid 1.5px;
+    padding: 1px;
+}
+.home .left .img{
+    height: 700px;
+    width: 100%;
+    margin-left: -12px;
+}
+.home .left .img img{
+    object-fit:cover;
+}
+.home .left span{
+    top: 20px; 
+    left: 25%;
+    padding: 15px;
+    
+}
+.home .left .boxs{
+    bottom: 20px;
+    left: 10%;
+    padding: 5px;
+}
+.home .left .boxs .time i{
+    color: #ff6900;
+}
+body{
+    background-color: beige;
+}
+.header .icon{
+    width: 45px;
+    height: 45px;
+    background-color: #ffd8bc;
+    color: #ff6900;
+}
+
+.nav-tabs .nav-link{
+    color: gray;
+}
+
+.nav-tabs {
+    --bs-nav-tabs-border-width:transparent
+}
+.navs{
+    padding-bottom: 20px ;
+    border-bottom: 1px solid rgb(212, 212, 212) ;
+}
+.nav-tabs .nav-link.active {
+    color: #ea580c;
+    border-bottom: 2px solid #ea580c;
+}
+.navs_tab{
+    height: 400px;
+}
+.home .right-content{
+    height: 700px;
+    scrollbar-width: thin;
+}
+.content1 .num{
+    width: 20px;
+    height: 20px;
+    background-color: #ea580c;
+}
+.content1{
+    background-color: rgb(255, 249, 236);
+}
+.home .caption{
+    line-height: 0.8;
+}
+.home .warning{
+    border-left: 3px solid red;
+}
+.home .rotate
+{
+    background-image: linear-gradient(90deg,#f86516,#ea580c,#fd5b03,#ec4402,rgb(255, 52, 52),rgb(252, 58, 33));
+    border: 1px solid transparent;
+    transition: all 0.3s;
+}
+.home .rotate:hover{
+    transform: scale(1.07);
+}
+.content1{
+    line-height: 2.5;
+}
+.content2 .num{
+    width: 40px;
+    height: 40px;
+    background-color: #ea580c;
+}
+.content3 .left .icon{
+    width: 50px;
+    height: 50px;
+
+}
+.content3 .fire{
+    background-color: #ffedd4    ;
+    color: #ea580c;
+}
+.content3 .row2 .carb{
+    background-color: #fef9c2    ;
+    color: #d08700    ;
+}
+.content3 .fire{
+    background-color: #ffedd4    ;
+}
+.content3 .cube{
+    background-color: #fce7f3    ;
+    color: #e60076    ;
+}
+.content3 .content{
+    width: 40%;
+    padding: 15px;
+    background-color: #fbf9fa;
+}
+.content4 .tips{
+    background-color: #fffbeb;
+    border-left: #ffb900 3px solid;
+}
+.content4 .tips i{
+    color: #ffae00;
+}

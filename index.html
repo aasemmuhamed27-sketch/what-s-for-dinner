@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+        <nav class="navbar bg-white">
+            <div class="container">
+              <div class="contnet  d-flex align-items-center">
+                  <div class="icon  d-flex justify-content-center align-items-center text-white rounded-circle me-2"><i class="fa-solid fa-utensils"></i></div>
+              <div class="title ">
+                <h5 class="fw-bold mt-1">What's For Dinner</h5>
+                <p>Your daily meal inspiration</p>
+              </div>
+              </div>
+            <div class="right d-flex">
+                <div class="icons d-flex">
+                    <div class="icon1 d-flex justify-content-center align-items-center mx-1 fs-5"><i class="fa-solid fa-bookmark"></i></div>
+                    <div class="icon1 d-flex justify-content-center align-items-center mx-1 fs-5"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                    <div class="icon1 d-flex justify-content-center align-items-center mx-1 fs-5"><i class="fa-solid fa-gear"></i></div>
+                  </div>
+                  <div class="img ms-2 rounded-circle">
+                    <img src="images/avatar-4.jpg" class="img-fluid w-100 rounded-circle" alt="">
+                  </div>
+            </div>
+            </div>
+          </nav>
+
+          <main>
+            <section class="home my-4 p-2 ">
+                <div class="container bg-white rounded-5 overflow-hidden">
+                    <div class="row">
+                        
+                        <div class="col-5 left position-relative overflow-hidden ">
+
+                            <div class="img bg-danger-subtle rounded-5 overflow-hidden " id="img">
+                                <img src="images/photo-(3).avif" class="w-100 h-100 img-fluid d-block" alt="">
+                            </div>
+                            <span class="badge text-bg-secondary position-absolute translate-middle-x rounded-4 bg-white" id="boxs"><i class="fa-solid fa-star " style="color:#FFD43B"></i> <span class="text-black">4.8 (356 reviews)</span></span>
+                            <div class="boxs rounded-4 bg-white w-75 m-auto position-absolute d-flex justify-content-center align-items-center  " id="box">
+                                <div class="box1 text-center lh-base mx-2 ">
+                                     <div class="icon time"> <i class="fa-solid fa-clock fs-5 "></i></div>
+                                    <p class="text-secondary">Prep Time</p>
+                                    <span class="fw-bold " id="time">10 min</span>
+                                    </div>
+                                <div class="box1 text-center lh-base mx-2 ">
+                                     <div class="icon"> <i class="fa-solid fa-fire-burner fs-5 text-danger"></i></div>
+                                    <p class="text-secondary">Cook Time</p>
+                                    <span class="fw-bold" id="cock">15 min</span>
+                                    </div>
+                                <div class="box1 text-center lh-base mx-2 ">
+                                     <div class="icon"> <i class="fa-solid fa-users fs-5 text-primary"></i></div>
+                                    <p class="text-secondary">Servings</p>
+                                    <span class="fw-bold " id="service">2 people</span>
+                                    </div>
+                            </div>
+                        </div>
+
+                        <div class="col-7 right-content  pt-3 overflow-y-scroll">
+                            <span class="badge text-bg-secondary mx-2 bg-success-subtle text-success">Intermediate</span>
+                            <span class="badge text-bg-secondary mx-2 bg-info-subtle text-primary">Asian</span>
+
+                            <div class="header my-4 d-flex align-items-center justify-content-between">
+                               <div class="left" id="title">
+                                <h2 class="fw-bold">Chicken Tikka Masala</h2>
+                                <p class="text-secondary">Rich and creamy Indian curry with tender chicken pieces</p>
+                               </div>
+                               <div class="right d-flex">
+                                <div class="icon mx-2 d-flex justify-content-center align-items-center rounded-3"><i class="fa-solid fa-bookmark"></i></div>
+                                <div class="icon mx-2 d-flex justify-content-center align-items-center rounded-3"><i class="fa-solid fa-share-nodes"></i></div>
+                            </div>
+                            </div>
+
+                            <div class="warning rounded-2 bg-danger-subtle bg-success-subtle d-flex align-items-center mx-3 px-3">
+                                <span><i class="fa-solid fa-triangle-exclamation text-danger mx-2"></i></span>
+                                <div class="caption">
+                                    <p class="mt-2">Extended Preparation Time</p>
+                                    <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                                </div>
+                            </div>
+
+                            <div class=" my-5 navs_tab">
+
+                                <ul class="nav nav-tabs navs justify-content-center mb-4" id="myTab" role="tablist">
+                                    <li class="nav-item fw-bold " role="presentation">
+                                      <button class="nav-link  active" id="front-tab" data-bs-toggle="tab" data-bs-target="#front-tab-pane" type="button" role="tab" aria-controls="front-tab-pane" aria-selected="true"><i class="fa-solid fa-list-check"></i> Ingredients</button>
+                                    </li>
+                                    <li class="nav-item fw-bold" role="presentation">
+                                      <button class="nav-link" id="back-tab" data-bs-toggle="tab" data-bs-target="#back-tab-pane" type="button" role="tab" aria-controls="back-tab-pane" aria-selected="false"><i class="fa-solid fa-book-open"></i> Instructions</button>
+                                    </li>
+                                    <li class="nav-item fw-bold" role="presentation">
+                                      <button class="nav-link " id="mobile-tab" data-bs-toggle="tab" data-bs-target="#mobile-tab-pane" type="button" role="tab" aria-controls="mobile-tab-pane" aria-selected="false"><i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+                                    </li>
+                                    <li class="nav-item fw-bold" role="presentation">
+                                      <button class="nav-link" id="cloud-tab" data-bs-toggle="tab" data-bs-target="#cloud-tab-pane" type="button" role="tab" aria-controls="cloud-tab-pane" aria-selected="false"><i class="fa-solid fa-lightbulb"></i>  Chef's Tips </button>
+                                    </li>
+                                  </ul>
+                                  <div class="tab-content" id="myTabContent">
+
+                                    <div class="tab-pane fade show active" id="front-tab-pane" role="tabpanel" aria-labelledby="front-tab" tabindex="0">
+                                        <div class="content1 p-2 rounded-3" id="Ingredients">
+                                            <div class="d-flex align-items-center"><div class="num rounded-circle mx-2 d-flex justify-content-center align-items-center text-white">1</div> <span>12 lasagna sheets</span></div>
+                                            <div class="d-flex align-items-center"><div class="num rounded-circle mx-2 d-flex justify-content-center align-items-center text-white">2</div> <span>500g ground beef</span></div>
+                                            <div class="d-flex align-items-center"><div class="num rounded-circle mx-2 d-flex justify-content-center align-items-center text-white">3</div> <span>400g canned tomatoes</span></div>
+                                            <div class="d-flex align-items-center"><div class="num rounded-circle mx-2 d-flex justify-content-center align-items-center text-white">4</div> <span>1 onion, diced</span></div>
+                                            <div class="d-flex align-items-center"><div class="num rounded-circle mx-2 d-flex justify-content-center align-items-center text-white">5</div> <span>2 carrots, diced</span></div>
+                                            <div class="d-flex align-items-center"><div class="num rounded-circle mx-2 d-flex justify-content-center align-items-center text-white">6</div> <span>500ml béchamel sauce</span></div>
+                                            <div class="d-flex align-items-center"><div class="num rounded-circle mx-2 d-flex justify-content-center align-items-center text-white">7</div> <span>200g mozzarella, grated</span></div>
+                                            <div class="d-flex align-items-center"><div class="num rounded-circle mx-2 d-flex justify-content-center align-items-center text-white">8</div> <span>100g parmesan cheese</span></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="tab-pane fade" id="back-tab-pane" role="tabpanel" aria-labelledby="back-tab" tabindex="0"> 
+                                        <div class="content2" id="Instructions">
+                                            <div class="d-flex align-items-center my-3 w-75"><div class="num rounded-3 mx-2 d-flex justify-content-center align-items-center text-white">1</div> <span>Wash and dry romaine lettuce thoroughly. Tear into bite-sized pieces.</span></div>
+                                            <div class="d-flex align-items-center my-3 w-75"><div class="num rounded-3 mx-2 d-flex justify-content-center align-items-center text-white">2</div> <span>Place lettuce in a large salad bowl.</span></div>
+                                            <div class="d-flex align-items-center my-3 w-75"><div class="num rounded-3 mx-2 d-flex justify-content-center align-items-center text-white">3</div> <span>Add Caesar dressing and toss until evenly coated.</span></div>
+                                            <div class="d-flex align-items-center my-3 w-75"><div class="num rounded-3 mx-2 d-flex justify-content-center align-items-center text-white">4</div> <span>Add croutons and half the parmesan cheese. Toss gently.</span></div>
+                                            <div class="d-flex align-items-center my-3 w-75"><div class="num rounded-3 mx-2 d-flex justify-content-center align-items-center text-white">5</div> <span>Top with remaining parmesan shavings and anchovies if using.</span></div>
+                                            <div class="d-flex align-items-center my-3 w-75"><div class="num rounded-3 mx-2 d-flex justify-content-center align-items-center text-white">6</div> <span>Serve immediately with lemon wedges and fresh black pepper.</span></div>
+                                        </div>                                    
+                                    </div>
+
+                                    <div class="tab-pane fade" id="mobile-tab-pane" role="tabpanel" aria-labelledby="mobile-tab" tabindex="0">
+                                        <div class="content3" id="Nutrition">
+                                            <div class="row1 my-2 d-flex justify-content-evenly">
+                                                <div class="content rounded-3  d-flex justify-content-between align-items-center">
+                                                <div class="left d-flex align-items-center">
+                                                    <div class="icon  rounded-3 d-flex justify-content-center align-items-center fire"><i class="fa-solid fa-fire  "></i></div>
+                                                    <span class="text-secondary mx-2">Calories</span>
+                                                </div>
+                                                <div class="right"><span class="fw-bold">320 kcal</span></div>
+                                            </div>
+                                            <div class="content rounded-3  d-flex justify-content-between align-items-center">
+                                                <div class="left d-flex align-items-center">
+                                                    <div class="icon  rounded-3 d-flex justify-content-center align-items-center bg-info-subtle"><i class="fa-solid fa-dumbbell text-primary"></i></div>
+                                                    <span class="text-secondary mx-2">Protein</span>
+                                                </div>
+                                                <div class="right"><span class="fw-bold">12g</span></div>
+                                            </div>
+                                        </div>
+                                            <div class="row2 my-2 d-flex justify-content-evenly">
+                                                <div class="content rounded-3  d-flex justify-content-between align-items-center">
+                                                <div class="left d-flex align-items-center">
+                                                    <div class="icon  rounded-3 d-flex justify-content-center align-items-center carb"><i class="fa-solid fa-wheat-awn "></i></div>
+                                                    <span class="text-secondary mx-2">Carbohydrates</span>
+                                                </div>
+                                                <div class="right"><span class="fw-bold">18g</span></div>
+                                            </div>
+                                            <div class="content rounded-3  d-flex justify-content-between align-items-center">
+                                                <div class="left d-flex align-items-center">
+                                                    <div class="icon  rounded-3 d-flex justify-content-center align-items-center bg-danger-subtle"><i class="fa-solid fa-droplet text-danger"></i></div>
+                                                    <span class="text-secondary mx-2">Fat</span>
+                                                </div>
+                                                <div class="right"><span class="fw-bold">22g</span></div>
+                                            </div>
+                                        </div>
+                                            <div class="row3 my-2 d-flex justify-content-evenly">
+                                                <div class="content rounded-3  d-flex justify-content-between align-items-center">
+                                                <div class="left d-flex align-items-center">
+                                                    <div class="icon  rounded-3 d-flex justify-content-center align-items-center bg-success-subtle"><i class="fa-solid fa-seedling text-success"></i></div>
+                                                    <span class="text-secondary mx-2">Fiber</span>
+                                                </div>
+                                                <div class="right"><span class="fw-bold">3g</span></div>
+                                            </div>
+                                            <div class="content rounded-3  d-flex justify-content-between align-items-center">
+                                                <div class="left d-flex align-items-center">
+                                                    <div class="icon  rounded-3 d-flex justify-content-center align-items-center cube"><i class="fa-solid fa-cube "></i></div>
+                                                    <span class="text-secondary mx-2">Sodium</span>
+                                                </div>
+                                                <div class="right"><span class="fw-bold">680mg</span></div>
+                                            </div>
+                                        </div>
+                            
+                                        </div>                                    
+                                    </div>
+                                    
+                                    <div class="tab-pane fade" id="cloud-tab-pane" role="tabpanel" aria-labelledby="cloud-tab" tabindex="0">
+                                        <div class="content4 " id="ChefsTips">
+                                            <div class="tips rounded-2  d-flex align-items-center mx-3 p-3 my-2">
+                                                <span><i class="fa-solid fa-check-circle  mx-2"></i></span>
+                                                <div class="caption">
+                                                    <p class="mt-2">Marinate chicken overnight for deeper flavor</p>
+                                                </div>
+                                            </div>
+                                            <div class="tips rounded-2 d-flex align-items-center mx-3 p-3 my-2">
+                                                <span><i class="fa-solid fa-check-circle  mx-2"></i></span>
+                                                <div class="caption">
+                                                    <p class="mt-2">Use full-fat coconut cream for richest sauce</p>
+                                                </div>
+                                            </div>
+                                            <div class="tips rounded-2  d-flex align-items-center mx-3 p-3 my-2">
+                                                <span><i class="fa-solid fa-check-circle  mx-2"></i></span>
+                                                <div class="caption">
+                                                    <p class="mt-2">Adjust spice level by varying the tikka paste amount</p>
+                                                </div>
+                                            </div>
+                                            <div class="tips rounded-2 d-flex align-items-center mx-3 p-3 my-2">
+                                                <span><i class="fa-solid fa-check-circle  mx-2"></i></span>
+                                                <div class="caption">
+                                                    <p class="mt-2">Serve with naan bread and basmati rice</p>
+                                                </div>
+                                            </div>
+                                        </div>                                
+                                    </div>
+
+                                  </div>
+            
+            
+                            </div>
+
+                            <button class="btn btn-danger mb-4 rotate p-2" onclick="change()"><i class="fa-solid fa-rotate"></i> Try Another Recipe</button>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+          </main>
+
+    <script src="js/script.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
